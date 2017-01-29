@@ -1,1 +1,1 @@
-As a player I want to fire a shot so that I can destroy my opponents ships
+As a player I want a fire shot function so that I choose where to fire the shots
