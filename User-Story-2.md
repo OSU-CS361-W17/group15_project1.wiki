@@ -1,0 +1,1 @@
+As a player I want fire a shot so that I can destroy my opponents ships
