@@ -1,0 +1,1 @@
+As a player I want a confirm hit function so that I can see if I hit or miss my opponents ships
