@@ -8,5 +8,5 @@ Conversation:
 Confirmation:  
 1. Have user select row 2 and column 2 for shot where Computer's Aircraft should be.  
 2. Confirm that a hit is reported.  
-5. Have user select row 1 and column 1 for shot where Computer should not have battle ship.  
-6. Confirm that a miss is reported.  
+3. Have user select row 1 and column 1 for shot where Computer should not have battle ship.  
+4. Confirm that a miss is reported.  
